@@ -2,10 +2,19 @@
 
 Required applications by package manager.
 
+## DNF
+
+Run the following commands to bootstrap a Linux distro that uses dnf.
+
+```bash
+sudo dnf copr enable -y atim/starship
+sudo dnf install -y $(grep -vE '^\s*(#|$)' "$(dirname "$0")/pkgs.txt")
+```
+
 ## Winget
 
-Run the following command to bootstrap a Windows environment with the applications defined in [winget.json][]. The
-`--ignore-unavailable` flag has intentionally been omitted in order to fail loudly when a package is missing.
+Run the following command to bootstrap a Windows environment. The `--ignore-unavailable` flag has been intentionally
+omitted in order to fail loudly when a package is missing.
 
 ```powershell
 winget import -i winget.json --accept-package-agreements --accept-source-agreements
