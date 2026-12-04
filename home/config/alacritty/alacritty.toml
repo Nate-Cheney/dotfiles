@@ -1,0 +1,49 @@
+# On Windows, Alacritty expects the config to be in:
+#     `C:\Users\<user>\AppData\Roaming\alacritty`
+
+[general]
+import = [
+    # Pre-configure catpuccin theme copied from:
+    # https://github.com/alacritty/alacritty-theme
+    "themes/catppuccin-macchiato.toml"
+]
+
+[font]
+size = 18
+
+[font.normal]
+family = "JetBrainsMono NFM"
+style = "Medium"
+
+[font.bold]
+family = "JetBrainsMono NFM"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono NFM"
+style = "Italic"
+
+[[keyboard.bindings]]
+key = "D"
+mods = "Control|Shift"
+action = "Quit"
+
+[[keyboard.bindings]]
+key = "Space"
+mods = "Control"
+chars = "\x00"
+
+[window]
+title = "Alacritty"
+dynamic_title = false
+padding = { x = 2, y = 2 }
+dynamic_padding = true
+opacity = 1.0
+blur = true
+decorations = "Full"
+decorations_theme_variant = "Dark"
+
+[terminal.shell]
+program = "pwsh"
+args = ["-NoLogo"]
+
