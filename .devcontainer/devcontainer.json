@@ -5,7 +5,7 @@
     "features": {
         "ghcr.io/devcontainers/features/node:2": {
             "version": "22",
-            "npmVersion": "12.2.0"
+            "npmVersion": "12.2.3"
         },
         "ghcr.io/jungaretti/features/vim:1": {}
     },
@@ -15,4 +15,3 @@
     ],
     "postCreateCommand": "bash .devcontainer/setup.sh"
 }
-

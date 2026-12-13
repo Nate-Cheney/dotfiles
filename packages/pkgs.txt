@@ -1,0 +1,15 @@
+# pkgs.txt
+git
+neovim
+tmux
+gcc
+make
+unzip
+cargo
+openssl
+ripgrep
+fd-find
+tree-sitter-cli
+alacritty
+starship
+nodejs

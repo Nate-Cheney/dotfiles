@@ -1,0 +1,34 @@
+{
+	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
+	"CreationDate" : "2026-12-04T09:47:50.292-00:00",
+	"Sources" :
+	[
+		{
+			"Packages" :
+			[
+				{ "PackageIdentifier" : "Microsoft.Git" },
+				{ "PackageIdentifier" : "Greenshot.Greenshot" },
+				{ "PackageIdentifier" : "Zen-Team.Zen-Browser" },
+				{ "PackageIdentifier" : "LinearOrbit.Linear" },
+				{ "PackageIdentifier" : "Neovim.Neovim" },
+				{ "PackageIdentifier" : "Starship.Starship" },
+				{ "PackageIdentifier" : "OpenJS.NodeJS.24" },
+				{ "PackageIdentifier" : "Alacritty.Alacritty" },
+				{ "PackageIdentifier" : "AutoHotkey.AutoHotkey" },
+				{ "PackageIdentifier" : "BurntSushi.ripgrep.GNU" },
+				{ "PackageIdentifier" : "Obsidian.Obsidian" },
+				{ "PackageIdentifier" : "marlocarlo.psmux" },
+				{ "PackageIdentifier" : "sharkdp.fd" },
+				{ "PackageIdentifier" : "tree-sitter.tree-sitter-cli" }
+			],
+			"SourceDetails" :
+			{
+				"Argument" : "https://cdn.winget.microsoft.com/cache",
+				"Identifier" : "Microsoft.Winget.Source_8wekyb3d8bbwe",
+				"Name" : "winget",
+				"Type" : "Microsoft.PreIndexed.Package"
+			}
+		}
+	],
+	"WinGetVersion" : "1.29.380"
+}
